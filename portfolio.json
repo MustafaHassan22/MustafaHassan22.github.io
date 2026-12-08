@@ -1,0 +1,205 @@
+{
+  "profileName": "Mustafa Hassan",
+  "hero": {
+    "primaryLabel": "Flutter developer",
+    "secondaryLabel": "backend knowledge",
+    "title": "Apps that feel right.",
+    "emphasis": "Backends that hold up.",
+    "intro": "I’m Mustafa, a Flutter developer who also builds the backend behind the experience. I work across mobile apps, Laravel APIs, and Python-based data projects.",
+    "location": "Based in Giza, Egypt",
+    "availability": "Open to remote work",
+    "workButton": "Explore my work",
+    "contactButton": "Get in touch"
+  },
+  "highlights": [
+    "Cross-platform Flutter apps",
+    "Laravel backends for 2 client websites",
+    "1,169 RAG content chunks indexed"
+  ],
+  "about": {
+    "label": "A little about me",
+    "title": "I like seeing the whole picture.",
+    "lead": "My work starts with the person using the product, then follows the request all the way through the app and into the data.",
+    "paragraphs": [
+      "I have hands-on Flutter experience building mobile features for marketplace, gym management, HR, and education products. I also build Laravel APIs and admin tools, with practical experience across authentication, authorization, CRUD workflows, validation, and file storage.",
+      "I’m a Computer Science graduate from Thebes Academy. I’m currently building a Python RAG backend with PostgreSQL and pgvector, and exploring local model integration with Ollama."
+    ],
+    "linkText": "More about my experience"
+  },
+  "sections": {
+    "workLabel": "Selected work",
+    "workTitle": "Backend work, built for real workflows.",
+    "workCopy": "Laravel features for client websites, plus a retrieval backend I’m building now.",
+    "mobileLabel": "Flutter in practice",
+    "mobileTitle": "Mobile apps, built with care.",
+    "mobileCopy": "Cross-platform product work across marketplaces, business tools, and education.",
+    "experienceLabel": "Where I’ve worked",
+    "experienceTitle": "Experience across the stack.",
+    "experienceCopy": "Product teams, client work, and practical delivery.",
+    "skillsLabel": "Tools I work with",
+    "skillsTitle": "A practical toolkit.",
+    "skillsCopy": "Skills shaped by building and maintaining real product features.",
+    "educationLabel": "Education",
+    "educationTitle": "Computer Science foundations."
+  },
+  "backendProjects": [
+    {
+      "number": "01",
+      "title": "Dr. Ahmed Clinic",
+      "type": "Client website · Laravel backend",
+      "description": "Built the backend and admin tools for clinic services, cases, and blog content, including authenticated access and content management workflows.",
+      "stack": ["Laravel", "Sanctum", "MySQL", "REST API"],
+      "href": "https://dr-ahmedabdrabou.com",
+      "linkLabel": "Visit live website",
+      "accent": "mint"
+    },
+    {
+      "number": "02",
+      "title": "Al-Koblan Manufacturer",
+      "type": "Client website · Laravel backend",
+      "description": "Implemented admin features for managing manufacturer information and products, with structured data and image upload support.",
+      "stack": ["Laravel", "Eloquent", "CRUD", "Storage"],
+      "href": "https://alkoblan.seo-wolves.com",
+      "linkLabel": "Visit live website",
+      "accent": "blue"
+    },
+    {
+      "number": "03",
+      "title": "Website RAG Backend",
+      "type": "Personal project · In progress",
+      "description": "Building a retrieval-augmented generation backend that indexes scraped website content for semantic search and local model experiments.",
+      "stack": ["Python", "PostgreSQL", "pgvector", "Docker"],
+      "metric": "1,169 content chunks ingested and indexed",
+      "accent": "lavender"
+    }
+  ],
+  "mobileProjects": [
+    {
+      "title": "Swapop",
+      "subtitle": "AI-powered marketplace",
+      "description": "Developed cross-platform Flutter features for swapping, buying, and selling, including the Trade Up flow and API-connected UI.",
+      "stack": "Flutter · Dart · BLoC · Clean Architecture",
+      "ios": "https://apps.apple.com/us/app/swapop/id6757165431",
+      "android": "https://play.google.com/store/search?q=swapop&c=apps"
+    },
+    {
+      "title": "FekraGYM",
+      "subtitle": "Gym and sports club management",
+      "description": "Contributed to a cloud-based ERP app, integrating REST APIs and building maintainable modules with BLoC/Cubit.",
+      "stack": "Flutter · REST APIs · BLoC/Cubit",
+      "ios": "https://apps.apple.com/us/app/fekra-gym-management-system/id6446263181",
+      "android": "https://play.google.com/store/apps/details?id=com.fikra.gymapp"
+    },
+    {
+      "title": "DocSuite HCM",
+      "subtitle": "Workforce management",
+      "description": "Worked on attendance, leave management, workflow requests, notifications, and employee self-service features.",
+      "stack": "Flutter · Authentication · Sync",
+      "ios": "https://apps.apple.com/us/app/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-docsuite-hcm/id6468419554",
+      "android": "https://play.google.com/store/apps/details?id=com.fikra.docsuitehr"
+    },
+    {
+      "title": "Your Schools",
+      "subtitle": "Education management",
+      "description": "Contributed features for school schedules, exams, homework, news, fee tracking, and in-app communication.",
+      "stack": "Flutter · Education · APIs",
+      "ios": "https://apps.apple.com/us/app/your-schools-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%D9%83%D9%85/id1459034556",
+      "android": "https://play.google.com/store/apps/details?id=com.elnooronline.madaresco"
+    }
+  ],
+  "graduationProject": {
+    "label": "Graduation project · 2024",
+    "title": "Curae — Medicine Donation App",
+    "description": "Flutter app for medicine listings, donor-to-beneficiary matching, and donation requests, using Firebase for data and user management.",
+    "grade": "Excellent"
+  },
+  "experiences": [
+    {
+      "role": "Backend Developer",
+      "company": "SEO Wolves",
+      "detail": "Project-based · Giza, Egypt",
+      "date": "Ongoing",
+      "description": "Developing and maintaining Laravel backends for two client websites and supporting the company website with fixes and improvements.",
+      "points": [
+        "Built REST APIs, Eloquent models, migrations, and seeders for client websites.",
+        "Implemented Laravel Sanctum authentication, authorization rules, and middleware.",
+        "Created admin dashboards and CRUD workflows, with validation and file uploads.",
+        "Tested endpoints with Postman and collaborated through Git branches."
+      ],
+      "icon": "server"
+    },
+    {
+      "role": "Flutter Developer",
+      "company": "Swapop",
+      "detail": "Remote · AI-powered marketplace",
+      "date": "May 2025 — Jan 2026",
+      "description": "Developed and maintained cross-platform marketplace features for iOS and Android in a remote team.",
+      "points": [
+        "Built reusable Flutter UI integrated with backend APIs and recommendation features.",
+        "Implemented the Trade Up experience using Clean Architecture and BLoC."
+      ],
+      "icon": "smartphone"
+    },
+    {
+      "role": "Flutter Developer Intern",
+      "company": "Aladdin",
+      "detail": "Nasr City, Cairo",
+      "date": "Jan 2024 — Mar 2024",
+      "description": "Built reusable Flutter screens and widgets, integrated REST APIs, and helped improve application stability through fixes and code reviews.",
+      "points": [],
+      "icon": "code"
+    },
+    {
+      "role": "Front-End Developer",
+      "company": "Cord Digital",
+      "detail": "Agouza, Giza",
+      "date": "Feb 2021 — Dec 2021",
+      "description": "Built responsive web interfaces, integrated REST APIs, and collaborated with UI/UX designers in a Git-based team workflow.",
+      "points": [],
+      "icon": "workflow"
+    }
+  ],
+  "skills": [
+    {
+      "title": "Backend",
+      "icon": "braces",
+      "items": ["PHP", "Laravel", "Python", "RESTful APIs", "Sanctum", "Eloquent ORM", "Middleware", "Validation"]
+    },
+    {
+      "title": "Data",
+      "icon": "database",
+      "items": ["MySQL", "PostgreSQL", "SQL", "pgvector", "Migrations", "Seeders", "Relational modeling"]
+    },
+    {
+      "title": "Mobile & frontend",
+      "icon": "smartphone",
+      "items": ["Flutter", "Dart", "BLoC", "Clean Architecture", "JavaScript", "Kotlin", "Firebase"]
+    },
+    {
+      "title": "Tools & workflow",
+      "icon": "layers",
+      "items": ["Git", "GitHub", "Postman", "Docker", "Ollama", "LlamaIndex", "VS Code", "n8n"]
+    }
+  ],
+  "education": {
+    "year": "2024",
+    "degree": "Bachelor of Computer Science",
+    "school": "Thebes Academy · GPA 2.98",
+    "location": "Giza, Egypt"
+  },
+  "contact": {
+    "label": "Get in touch",
+    "title": "Have a good project",
+    "titleLineTwo": "in mind?",
+    "emphasis": "Let’s talk.",
+    "copy": "For Flutter, backend, or full product work, send me a note.",
+    "email": "moshassen000@gmail.com",
+    "phoneDisplay": "+20 112 535 2282",
+    "phoneLink": "+201125352282",
+    "linkedinUrl": "https://www.linkedin.com/in/mostafa-mohamed-43114a223",
+    "linkedinName": "Mostafa Mohamed",
+    "githubUrl": "https://github.com/MustafaHassan22",
+    "githubName": "MustafaHassan22"
+  },
+  "footerCredit": "Designed & built with care"
+}
