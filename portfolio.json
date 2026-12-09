@@ -80,7 +80,7 @@
       "description": "Developed cross-platform Flutter features for swapping, buying, and selling, including the Trade Up flow and API-connected UI.",
       "stack": "Flutter · Dart · BLoC · Clean Architecture",
       "ios": "https://apps.apple.com/us/app/swapop/id6757165431",
-      "android": "https://play.google.com/store/search?q=swapop&c=apps"
+      "android": "play.google.com/store/apps/details?id=swapop.app"
     },
     {
       "title": "FekraGYM",
